@@ -1,8 +1,128 @@
-html, body {
+* {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-canvas {
-  display: block;
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9fa; /* Mantine light gray background */
+  color: #212529; /* Mantine dark text */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.header {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #228be6; /* Mantine blue */
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  font-size: 1.1rem;
+  color: #868e96; /* Mantine subtle gray text */
+}
+
+.header a {
+  color: #228be6;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.header a:hover {
+  color: #1c7ed6;
+  text-decoration: underline;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 2rem 2rem 2rem;
+}
+
+.controls-panel {
+  background-color: #ffffff;
+  padding: 2rem;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.05),
+    0 1px 2px rgba(0, 0, 0, 0.1);
+  min-width: 280px;
+}
+
+.controls-panel h2 {
+  font-size: 1.5rem;
+  color: #343a40;
+  border-bottom: 1px solid #e9ecef;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.95rem;
+}
+
+#canvas-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 1rem;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.05),
+    0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    flex-direction: column;
+    align-items: center;
+  }
+  .controls-panel {
+    width: 100%;
+  }
+}
+
+/* p5.js DOM elements specific styling */
+button {
+  background-color: #228be6; /* Mantine filled button default */
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+button:hover {
+  background-color: #1c7ed6; /* Mantine hover shade */
+}
+
+input[type="range"] {
+  width: 100%;
+  cursor: pointer;
 }

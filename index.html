@@ -1,18 +1,48 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>N-Queens Visualizer | By Danny</title>
 
-    <title>Sketch</title>
+    <!-- Google Fonts for typography -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
 
-    <link rel="stylesheet" type="text/css" href="style.css" />
-
+    <!-- p5.js libraries -->
     <script src="libraries/p5.min.js"></script>
     <script src="libraries/p5.sound.min.js"></script>
+    <script src="sketch.js" defer></script>
   </head>
-
   <body>
-    <script src="sketch.js"></script>
+    <div class="header">
+      <h1>N-Queens Problem Visualizer</h1>
+      <p>
+        Created by
+        <a
+          href="https://github.com/Danny-Wits"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Danny</a
+        >
+        |
+        <a
+          href="https://github.com/Danny-Wits/nQueen"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Source Code</a
+        >
+      </p>
+    </div>
+    <div class="main-content">
+      <div class="controls-panel">
+        <h2>Controls</h2>
+        <div class="controls"></div>
+      </div>
+      <div id="canvas-container"></div>
+    </div>
   </body>
 </html>
